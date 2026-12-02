@@ -417,7 +417,7 @@
     "cagr10y": 8,
     "volatility": 17.1,
     "maxDrawdown": -29,
-    "sharpeRatio": 0.33,
+    "sharpeRatio": 0.32,
     "distributionPolicy": "acc"
   },
   {
@@ -444,7 +444,7 @@
     "cagr10y": 9.4,
     "volatility": 15.8,
     "maxDrawdown": -35.2,
-    "sharpeRatio": 0.36,
+    "sharpeRatio": 0.37,
     "trackingDifference": 0.03,
     "sectorWeights": {
       "Financial Services": 18.2,
@@ -743,7 +743,7 @@
     "cagr3y": 8.5,
     "cagr5y": 0.8,
     "cagr10y": 3.3,
-    "volatility": 16.2,
+    "volatility": 16.3,
     "maxDrawdown": -42.4,
     "sharpeRatio": 0.07,
     "trackingDifference": 0.18,
@@ -1122,7 +1122,7 @@
     "cagr10y": 9.5,
     "volatility": 16.1,
     "maxDrawdown": -35.7,
-    "sharpeRatio": 0.35,
+    "sharpeRatio": 0.36,
     "distributionPolicy": "acc"
   },
   {
@@ -1150,7 +1150,7 @@
     "cagr10y": 7.4,
     "volatility": 25.7,
     "maxDrawdown": -64.2,
-    "sharpeRatio": 0.13,
+    "sharpeRatio": 0.12,
     "distributionPolicy": "acc"
   },
   {
@@ -1343,7 +1343,7 @@
     "cagr10y": -0.6,
     "volatility": 10.2,
     "maxDrawdown": -26.7,
-    "sharpeRatio": -0.07
+    "sharpeRatio": -0.08
   },
   {
     "id": "ishares-core-sp500-acc",
@@ -1370,7 +1370,7 @@
     "cagr10y": 13.9,
     "volatility": 16.4,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.7
+    "sharpeRatio": 0.69
   },
   {
     "id": "ishares-core-msci-em-imi",
@@ -1526,7 +1526,7 @@
     "cagr3y": 14.8,
     "cagr5y": 10.2,
     "cagr10y": 9.4,
-    "volatility": 15.8,
+    "volatility": 15.9,
     "maxDrawdown": -35.6,
     "sharpeRatio": 0.36
   },
@@ -1608,7 +1608,7 @@
     "cagr10y": 11.4,
     "volatility": 15.5,
     "maxDrawdown": -33.3,
-    "sharpeRatio": 0.56
+    "sharpeRatio": 0.55
   },
   {
     "id": "amundi-msci-world-swap",
@@ -1715,7 +1715,7 @@
     "cagr10y": 8.2,
     "volatility": 17.6,
     "maxDrawdown": -32.7,
-    "sharpeRatio": 0.32
+    "sharpeRatio": 0.31
   },
   {
     "id": "ishares-property-yield-dist",
@@ -1742,7 +1742,7 @@
     "cagr10y": 3.5,
     "volatility": 17.1,
     "maxDrawdown": -42.8,
-    "sharpeRatio": 0.09
+    "sharpeRatio": 0.08
   },
   {
     "id": "ishares-euro-govt-7-10-dist",
@@ -2185,7 +2185,7 @@
     "cagr10y": 8.5,
     "volatility": 15.6,
     "maxDrawdown": -33.3,
-    "sharpeRatio": 0.29
+    "sharpeRatio": 0.3
   },
   {
     "id": "xtrackers-future-mobility",
@@ -2346,7 +2346,7 @@
     "cagr10y": 11,
     "volatility": 17.6,
     "maxDrawdown": -38.9,
-    "sharpeRatio": 0.5
+    "sharpeRatio": 0.51
   },
   {
     "id": "spdr-world-healthcare",
@@ -2528,12 +2528,12 @@
     "exchange": "Xetra",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 6.9,
+    "cagr1y": 7.8,
     "cagr3y": 15.4,
-    "cagr5y": 10.3,
+    "cagr5y": 9.9,
     "volatility": 17.1,
     "maxDrawdown": -26.7,
-    "sharpeRatio": 0.4
+    "sharpeRatio": 0.41
   },
   {
     "id": "ishares-stoxx-utilities",
@@ -2851,7 +2851,7 @@
     "cagr10y": 8.5,
     "volatility": 18.5,
     "maxDrawdown": -38.7,
-    "sharpeRatio": 0.27
+    "sharpeRatio": 0.28
   },
   {
     "id": "xtrackers-euro-stoxx-50",
@@ -2878,7 +2878,7 @@
     "cagr10y": 10.3,
     "volatility": 18.5,
     "maxDrawdown": -38.5,
-    "sharpeRatio": 0.34
+    "sharpeRatio": 0.35
   },
   {
     "id": "xtrackers-quality-dividend",
@@ -2905,7 +2905,7 @@
     "cagr10y": 9.6,
     "volatility": 15.8,
     "maxDrawdown": -36.2,
-    "sharpeRatio": 0.42
+    "sharpeRatio": 0.43
   },
   {
     "id": "xtrackers-msci-emu",
@@ -2932,7 +2932,7 @@
     "cagr10y": 9.8,
     "volatility": 17.3,
     "maxDrawdown": -38,
-    "sharpeRatio": 0.35
+    "sharpeRatio": 0.36
   },
   {
     "id": "amundi-msci-world-2-dist",
