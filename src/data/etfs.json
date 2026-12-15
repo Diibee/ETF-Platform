@@ -21,9 +21,9 @@
     "cagr3y": 16,
     "cagr5y": 10.3,
     "cagr10y": 11.7,
-    "volatility": 15.5,
+    "volatility": 15.4,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.65,
+    "sharpeRatio": 0.64,
     "trackingDifference": -0.01,
     "sectorWeights": {
       "Technology": 24.5,
@@ -278,7 +278,7 @@
     "cagr10y": 7.7,
     "volatility": 18.9,
     "maxDrawdown": -32.5,
-    "sharpeRatio": 0.36,
+    "sharpeRatio": 0.34,
     "trackingDifference": 0.05,
     "sectorWeights": {
       "Technology": 21.3,
@@ -417,7 +417,7 @@
     "cagr10y": 7.7,
     "volatility": 17.1,
     "maxDrawdown": -29,
-    "sharpeRatio": 0.36,
+    "sharpeRatio": 0.35,
     "distributionPolicy": "acc"
   },
   {
@@ -444,7 +444,7 @@
     "cagr10y": 9.1,
     "volatility": 15.8,
     "maxDrawdown": -35.2,
-    "sharpeRatio": 0.42,
+    "sharpeRatio": 0.41,
     "trackingDifference": 0.03,
     "sectorWeights": {
       "Financial Services": 18.2,
@@ -745,7 +745,7 @@
     "cagr10y": 3.1,
     "volatility": 16.2,
     "maxDrawdown": -42.4,
-    "sharpeRatio": 0.12,
+    "sharpeRatio": 0.1,
     "trackingDifference": 0.18,
     "sectorWeights": {
       "Diversified REITs": 22.4,
@@ -903,9 +903,9 @@
     "cagr3y": 18.2,
     "cagr5y": 11.7,
     "cagr10y": 18.8,
-    "volatility": 20.3,
+    "volatility": 20.2,
     "maxDrawdown": -31.1,
-    "sharpeRatio": 0.8,
+    "sharpeRatio": 0.79,
     "distributionPolicy": "acc"
   },
   {
@@ -933,7 +933,7 @@
     "cagr10y": 18.7,
     "volatility": 20.2,
     "maxDrawdown": -31.3,
-    "sharpeRatio": 0.81,
+    "sharpeRatio": 0.79,
     "distributionPolicy": "acc"
   },
   {
@@ -1042,7 +1042,7 @@
     "cagr10y": 11.7,
     "volatility": 15.5,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.65,
+    "sharpeRatio": 0.63,
     "distributionPolicy": "acc"
   },
   {
@@ -1122,7 +1122,7 @@
     "cagr10y": 9.1,
     "volatility": 16,
     "maxDrawdown": -35.7,
-    "sharpeRatio": 0.42,
+    "sharpeRatio": 0.4,
     "distributionPolicy": "acc"
   },
   {
@@ -1150,7 +1150,7 @@
     "cagr10y": 7.2,
     "volatility": 25.7,
     "maxDrawdown": -64.2,
-    "sharpeRatio": 0.15,
+    "sharpeRatio": 0.14,
     "distributionPolicy": "acc"
   },
   {
@@ -1206,7 +1206,7 @@
     "cagr10y": 2.7,
     "volatility": 6.7,
     "maxDrawdown": -24.7,
-    "sharpeRatio": 0.16,
+    "sharpeRatio": 0.15,
     "distributionPolicy": "acc"
   },
   {
@@ -1343,7 +1343,7 @@
     "cagr10y": -0.3,
     "volatility": 10.2,
     "maxDrawdown": -26.7,
-    "sharpeRatio": -0.09
+    "sharpeRatio": -0.08
   },
   {
     "id": "ishares-core-sp500-acc",
@@ -1370,7 +1370,7 @@
     "cagr10y": 13.5,
     "volatility": 16.3,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.74
+    "sharpeRatio": 0.72
   },
   {
     "id": "ishares-core-msci-em-imi",
@@ -1397,7 +1397,7 @@
     "cagr10y": 7.9,
     "volatility": 19.9,
     "maxDrawdown": -38.7,
-    "sharpeRatio": 0.33
+    "sharpeRatio": 0.32
   },
   {
     "id": "amundi-prime-all-country",
@@ -1448,7 +1448,7 @@
     "cagr10y": 11.5,
     "volatility": 15.9,
     "maxDrawdown": -34.1,
-    "sharpeRatio": 0.6
+    "sharpeRatio": 0.58
   },
   {
     "id": "ishares-healthcare-innovation",
@@ -1528,7 +1528,7 @@
     "cagr10y": 9.1,
     "volatility": 15.8,
     "maxDrawdown": -35.6,
-    "sharpeRatio": 0.42
+    "sharpeRatio": 0.41
   },
   {
     "id": "wisdomtree-ai",
@@ -1581,7 +1581,7 @@
     "cagr10y": 10.9,
     "volatility": 16.3,
     "maxDrawdown": -34.4,
-    "sharpeRatio": 0.56
+    "sharpeRatio": 0.55
   },
   {
     "id": "xtrackers-msci-ac-world",
@@ -1608,7 +1608,7 @@
     "cagr10y": 11,
     "volatility": 15.5,
     "maxDrawdown": -33.3,
-    "sharpeRatio": 0.61
+    "sharpeRatio": 0.59
   },
   {
     "id": "amundi-msci-world-swap",
@@ -1635,7 +1635,7 @@
     "cagr10y": 11.5,
     "volatility": 14.9,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.65
+    "sharpeRatio": 0.64
   },
   {
     "id": "ishares-electric-vehicles",
@@ -1769,7 +1769,7 @@
     "cagr10y": -0.1,
     "volatility": 6,
     "maxDrawdown": -23.2,
-    "sharpeRatio": -0.32
+    "sharpeRatio": -0.3
   },
   {
     "id": "xtrackers-eurozone-govt",
@@ -1823,7 +1823,7 @@
     "cagr10y": 7.8,
     "volatility": 21.3,
     "maxDrawdown": -45.5,
-    "sharpeRatio": 0.36
+    "sharpeRatio": 0.35
   },
   {
     "id": "ishares-physical-gold-sgln",
@@ -1890,7 +1890,7 @@
     "cagr10y": 2.7,
     "volatility": 27.7,
     "maxDrawdown": -53.3,
-    "sharpeRatio": 0.06
+    "sharpeRatio": 0.05
   },
   {
     "id": "amundi-stoxx-50",
@@ -1915,9 +1915,9 @@
     "cagr3y": 12.3,
     "cagr5y": 10.4,
     "cagr10y": 9.2,
-    "volatility": 15.5,
+    "volatility": 15.4,
     "maxDrawdown": -32.6,
-    "sharpeRatio": 0.43
+    "sharpeRatio": 0.42
   },
   {
     "id": "xtrackers-eur-overnight",
@@ -2024,7 +2024,7 @@
     "cagr10y": 9.1,
     "volatility": 15.8,
     "maxDrawdown": -35.6,
-    "sharpeRatio": 0.43
+    "sharpeRatio": 0.41
   },
   {
     "id": "vanguard-ftse-100",
@@ -2051,7 +2051,7 @@
     "cagr10y": 8.5,
     "volatility": 15.1,
     "maxDrawdown": -34.3,
-    "sharpeRatio": 0.5
+    "sharpeRatio": 0.48
   },
   {
     "id": "vanguard-japan-acc",
@@ -2104,7 +2104,7 @@
     "cagr10y": 13.6,
     "volatility": 16.3,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.75
+    "sharpeRatio": 0.72
   },
   {
     "id": "amundi-nasdaq-100-swap",
@@ -2131,7 +2131,7 @@
     "cagr10y": -21,
     "volatility": 20.2,
     "maxDrawdown": -98.6,
-    "sharpeRatio": -1.01
+    "sharpeRatio": -1.02
   },
   {
     "id": "amundi-euro-corp-sri",
@@ -2185,7 +2185,7 @@
     "cagr10y": 8.2,
     "volatility": 15.6,
     "maxDrawdown": -33.3,
-    "sharpeRatio": 0.36
+    "sharpeRatio": 0.35
   },
   {
     "id": "xtrackers-future-mobility",
@@ -2319,7 +2319,7 @@
     "cagr10y": 10.4,
     "volatility": 15.1,
     "maxDrawdown": -26.2,
-    "sharpeRatio": 0.45
+    "sharpeRatio": 0.44
   },
   {
     "id": "xtrackers-world-industrials",
@@ -2373,7 +2373,7 @@
     "cagr10y": 10.3,
     "volatility": 14.9,
     "maxDrawdown": -26.2,
-    "sharpeRatio": 0.46
+    "sharpeRatio": 0.45
   },
   {
     "id": "xtrackers-world-value",
@@ -2427,7 +2427,7 @@
     "cagr10y": 7.7,
     "volatility": 14.4,
     "maxDrawdown": -28.6,
-    "sharpeRatio": 0.44
+    "sharpeRatio": 0.42
   },
   {
     "id": "xtrackers-sp500-equal",
@@ -2507,7 +2507,7 @@
     "cagr10y": 8.7,
     "volatility": 18.5,
     "maxDrawdown": -41.2,
-    "sharpeRatio": 0.41
+    "sharpeRatio": 0.39
   },
   {
     "id": "ishares-core-dax",
@@ -2560,7 +2560,7 @@
     "cagr10y": 12.3,
     "volatility": 17.1,
     "maxDrawdown": -33.2,
-    "sharpeRatio": 0.51
+    "sharpeRatio": 0.5
   },
   {
     "id": "ishares-us-select-dividend",
@@ -2587,7 +2587,7 @@
     "cagr10y": 8.1,
     "volatility": 19.2,
     "maxDrawdown": -40.5,
-    "sharpeRatio": 0.41
+    "sharpeRatio": 0.4
   },
   {
     "id": "amundi-italy-btp-10y",
@@ -2665,7 +2665,7 @@
     "cagr10y": 5.9,
     "volatility": 23.2,
     "maxDrawdown": -35.1,
-    "sharpeRatio": 0.22
+    "sharpeRatio": 0.2
   },
   {
     "id": "spdr-europe-small-value",
@@ -2692,7 +2692,7 @@
     "cagr10y": 8.3,
     "volatility": 18.2,
     "maxDrawdown": -43.9,
-    "sharpeRatio": 0.34
+    "sharpeRatio": 0.32
   },
   {
     "id": "jpm-us-equity",
@@ -2849,9 +2849,9 @@
     "cagr3y": 14,
     "cagr5y": 9.3,
     "cagr10y": 7.8,
-    "volatility": 18.5,
+    "volatility": 18.4,
     "maxDrawdown": -38.7,
-    "sharpeRatio": 0.32
+    "sharpeRatio": 0.31
   },
   {
     "id": "xtrackers-euro-stoxx-50",
@@ -2876,9 +2876,9 @@
     "cagr3y": 13.4,
     "cagr5y": 10.9,
     "cagr10y": 9.7,
-    "volatility": 18.5,
+    "volatility": 18.4,
     "maxDrawdown": -38.5,
-    "sharpeRatio": 0.4
+    "sharpeRatio": 0.39
   },
   {
     "id": "xtrackers-quality-dividend",
@@ -2905,7 +2905,7 @@
     "cagr10y": 9,
     "volatility": 15.8,
     "maxDrawdown": -36.2,
-    "sharpeRatio": 0.48
+    "sharpeRatio": 0.46
   },
   {
     "id": "xtrackers-msci-emu",
@@ -2930,9 +2930,9 @@
     "cagr3y": 14.3,
     "cagr5y": 10,
     "cagr10y": 9.3,
-    "volatility": 17.3,
+    "volatility": 17.2,
     "maxDrawdown": -38,
-    "sharpeRatio": 0.41
+    "sharpeRatio": 0.4
   },
   {
     "id": "amundi-msci-world-2-dist",
@@ -2957,9 +2957,9 @@
     "cagr3y": 16,
     "cagr5y": 10.3,
     "cagr10y": 11.7,
-    "volatility": 15.7,
+    "volatility": 15.6,
     "maxDrawdown": -33.5,
-    "sharpeRatio": 0.64
+    "sharpeRatio": 0.63
   },
   {
     "id": "spdr-msci-em",
@@ -2984,9 +2984,9 @@
     "cagr3y": 17.1,
     "cagr5y": 6.2,
     "cagr10y": 7.6,
-    "volatility": 20.4,
+    "volatility": 20.3,
     "maxDrawdown": -39.8,
-    "sharpeRatio": 0.32
+    "sharpeRatio": 0.31
   },
   {
     "id": "amundi-core-sp500-dist",
@@ -3011,9 +3011,9 @@
     "cagr3y": 16.9,
     "cagr5y": 11.2,
     "cagr10y": 13.7,
-    "volatility": 16.4,
+    "volatility": 16.3,
     "maxDrawdown": -33.8,
-    "sharpeRatio": 0.75
+    "sharpeRatio": 0.73
   },
   {
     "id": "wisdomtree-battery",
