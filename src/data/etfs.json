@@ -1397,7 +1397,7 @@
     "cagr10y": 8.1,
     "volatility": 19.9,
     "maxDrawdown": -38.7,
-    "sharpeRatio": 0.3
+    "sharpeRatio": 0.31
   },
   {
     "id": "amundi-prime-all-country",
@@ -1448,7 +1448,7 @@
     "cagr10y": 11.9,
     "volatility": 15.9,
     "maxDrawdown": -34.1,
-    "sharpeRatio": 0.6
+    "sharpeRatio": 0.59
   },
   {
     "id": "ishares-healthcare-innovation",
@@ -1522,13 +1522,13 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 15.3,
+    "cagr1y": 15.5,
     "cagr3y": 14.4,
-    "cagr5y": 9.7,
+    "cagr5y": 9.8,
     "cagr10y": 9.1,
     "volatility": 15.8,
     "maxDrawdown": -35.6,
-    "sharpeRatio": 0.41
+    "sharpeRatio": 0.42
   },
   {
     "id": "wisdomtree-ai",
@@ -1629,8 +1629,8 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 17.9,
-    "cagr3y": 16.9,
+    "cagr1y": 18,
+    "cagr3y": 17,
     "cagr5y": 10.7,
     "cagr10y": 11.8,
     "volatility": 14.9,
@@ -1713,9 +1713,9 @@
     "cagr3y": 15.3,
     "cagr5y": 8.4,
     "cagr10y": 8.1,
-    "volatility": 17.7,
+    "volatility": 17.6,
     "maxDrawdown": -32.7,
-    "sharpeRatio": 0.33
+    "sharpeRatio": 0.32
   },
   {
     "id": "ishares-property-yield-dist",
@@ -1763,13 +1763,13 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": -1.2,
+    "cagr1y": -1.4,
     "cagr3y": 0.1,
     "cagr5y": -2.6,
     "cagr10y": -0.3,
     "volatility": 6,
     "maxDrawdown": -23.2,
-    "sharpeRatio": -0.32
+    "sharpeRatio": -0.33
   },
   {
     "id": "xtrackers-eurozone-govt",
@@ -1911,9 +1911,9 @@
     "exchange": "Euronext Paris",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 14.2,
-    "cagr3y": 13.1,
-    "cagr5y": 10.5,
+    "cagr1y": 14.3,
+    "cagr3y": 13.2,
+    "cagr5y": 10.6,
     "cagr10y": 9.3,
     "volatility": 15.4,
     "maxDrawdown": -32.6,
@@ -2020,7 +2020,7 @@
     "distributionPolicy": "acc",
     "cagr1y": 15.2,
     "cagr3y": 14.6,
-    "cagr5y": 9.7,
+    "cagr5y": 9.8,
     "cagr10y": 9.2,
     "volatility": 15.8,
     "maxDrawdown": -35.6,
@@ -2051,7 +2051,7 @@
     "cagr10y": 8.2,
     "volatility": 15.1,
     "maxDrawdown": -34.3,
-    "sharpeRatio": 0.47
+    "sharpeRatio": 0.46
   },
   {
     "id": "vanguard-japan-acc",
@@ -2129,7 +2129,7 @@
     "cagr3y": -69.3,
     "cagr5y": -50.2,
     "cagr10y": -20.8,
-    "volatility": 20.2,
+    "volatility": 20.3,
     "maxDrawdown": -98.6,
     "sharpeRatio": -1
   },
@@ -2152,13 +2152,13 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 1.1,
-    "cagr3y": 2.6,
+    "cagr1y": 0.7,
+    "cagr3y": 2.4,
     "cagr5y": 0,
-    "cagr10y": 0.7,
+    "cagr10y": 0.6,
     "volatility": 4.4,
     "maxDrawdown": -17.2,
-    "sharpeRatio": -0.23
+    "sharpeRatio": -0.25
   },
   {
     "id": "ishares-msci-europe-sri",
@@ -2179,8 +2179,8 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 15.9,
-    "cagr3y": 7.9,
+    "cagr1y": 15.7,
+    "cagr3y": 7.8,
     "cagr5y": 4.8,
     "cagr10y": 8.2,
     "volatility": 15.5,
@@ -2373,7 +2373,7 @@
     "cagr10y": 10.2,
     "volatility": 14.9,
     "maxDrawdown": -26.2,
-    "sharpeRatio": 0.44
+    "sharpeRatio": 0.43
   },
   {
     "id": "xtrackers-world-value",
@@ -2454,7 +2454,7 @@
     "cagr10y": 11,
     "volatility": 19.3,
     "maxDrawdown": -39,
-    "sharpeRatio": 0.5
+    "sharpeRatio": 0.48
   },
   {
     "id": "ishares-digital-security",
@@ -2507,7 +2507,7 @@
     "cagr10y": 8.9,
     "volatility": 18.5,
     "maxDrawdown": -41.2,
-    "sharpeRatio": 0.39
+    "sharpeRatio": 0.38
   },
   {
     "id": "ishares-core-dax",
@@ -2528,9 +2528,9 @@
     "exchange": "Xetra",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 7.7,
-    "cagr3y": 15.7,
-    "cagr5y": 10.2,
+    "cagr1y": 8.1,
+    "cagr3y": 15.9,
+    "cagr5y": 10.3,
     "volatility": 17.1,
     "maxDrawdown": -26.7,
     "sharpeRatio": 0.44
@@ -2632,10 +2632,10 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 6.8,
-    "cagr3y": 15.6,
-    "cagr5y": 9.6,
-    "cagr10y": 12.2,
+    "cagr1y": 7.6,
+    "cagr3y": 15.9,
+    "cagr5y": 9.8,
+    "cagr10y": 12.3,
     "volatility": 15.6,
     "maxDrawdown": -34.2,
     "sharpeRatio": 0.63
@@ -2824,7 +2824,7 @@
     "cagr10y": 0.9,
     "volatility": 8.7,
     "maxDrawdown": -31.3,
-    "sharpeRatio": -0.13
+    "sharpeRatio": -0.11
   },
   {
     "id": "xtrackers-dax-esg",
@@ -2953,13 +2953,13 @@
     "exchange": "Euronext Paris",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": 18.4,
+    "cagr1y": 18.5,
     "cagr3y": 17.3,
     "cagr5y": 11,
     "cagr10y": 12,
     "volatility": 15.7,
     "maxDrawdown": -33.5,
-    "sharpeRatio": 0.64
+    "sharpeRatio": 0.65
   },
   {
     "id": "spdr-msci-em",
@@ -2986,7 +2986,7 @@
     "cagr10y": 7.9,
     "volatility": 20.4,
     "maxDrawdown": -39.8,
-    "sharpeRatio": 0.29
+    "sharpeRatio": 0.3
   },
   {
     "id": "amundi-core-sp500-dist",
