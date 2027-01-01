@@ -23,7 +23,7 @@
     "cagr10y": 12.2,
     "volatility": 15.4,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.65,
+    "sharpeRatio": 0.67,
     "trackingDifference": -0.01,
     "sectorWeights": {
       "Technology": 24.5,
@@ -417,7 +417,7 @@
     "cagr10y": 8.4,
     "volatility": 17.1,
     "maxDrawdown": -29,
-    "sharpeRatio": 0.37,
+    "sharpeRatio": 0.38,
     "distributionPolicy": "acc"
   },
   {
@@ -743,9 +743,9 @@
     "cagr3y": 6.5,
     "cagr5y": 0.5,
     "cagr10y": 3.3,
-    "volatility": 16.2,
+    "volatility": 16.1,
     "maxDrawdown": -42.4,
-    "sharpeRatio": 0.1,
+    "sharpeRatio": 0.12,
     "trackingDifference": 0.18,
     "sectorWeights": {
       "Diversified REITs": 22.4,
@@ -1150,7 +1150,7 @@
     "cagr10y": 7.6,
     "volatility": 25.6,
     "maxDrawdown": -64.2,
-    "sharpeRatio": 0.13,
+    "sharpeRatio": 0.14,
     "distributionPolicy": "acc"
   },
   {
@@ -1370,7 +1370,7 @@
     "cagr10y": 14,
     "volatility": 16.3,
     "maxDrawdown": -33.6,
-    "sharpeRatio": 0.74
+    "sharpeRatio": 0.75
   },
   {
     "id": "ishares-core-msci-em-imi",
@@ -1397,7 +1397,7 @@
     "cagr10y": 7.9,
     "volatility": 19.9,
     "maxDrawdown": -38.7,
-    "sharpeRatio": 0.31
+    "sharpeRatio": 0.33
   },
   {
     "id": "amundi-prime-all-country",
@@ -1448,7 +1448,7 @@
     "cagr10y": 11.8,
     "volatility": 15.9,
     "maxDrawdown": -34.1,
-    "sharpeRatio": 0.59
+    "sharpeRatio": 0.61
   },
   {
     "id": "ishares-healthcare-innovation",
@@ -1608,7 +1608,7 @@
     "cagr10y": 11.5,
     "volatility": 15.5,
     "maxDrawdown": -33.3,
-    "sharpeRatio": 0.61
+    "sharpeRatio": 0.62
   },
   {
     "id": "amundi-msci-world-swap",
@@ -1715,7 +1715,7 @@
     "cagr10y": 8.2,
     "volatility": 17.6,
     "maxDrawdown": -32.7,
-    "sharpeRatio": 0.32
+    "sharpeRatio": 0.34
   },
   {
     "id": "ishares-property-yield-dist",
@@ -1763,7 +1763,7 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": -1.9,
+    "cagr1y": -2,
     "cagr3y": 0.4,
     "cagr5y": -2.6,
     "cagr10y": -0.4,
@@ -1821,9 +1821,9 @@
     "cagr3y": 8,
     "cagr5y": 3.9,
     "cagr10y": 7.7,
-    "volatility": 21.4,
+    "volatility": 21.3,
     "maxDrawdown": -45.5,
-    "sharpeRatio": 0.34
+    "sharpeRatio": 0.36
   },
   {
     "id": "ishares-physical-gold-sgln",
@@ -2051,7 +2051,7 @@
     "cagr10y": 8.1,
     "volatility": 15.1,
     "maxDrawdown": -34.3,
-    "sharpeRatio": 0.47
+    "sharpeRatio": 0.49
   },
   {
     "id": "vanguard-japan-acc",
@@ -2152,9 +2152,9 @@
     "exchange": "Borsa Italiana",
     "tradingCurrency": "EUR",
     "distributionPolicy": "acc",
-    "cagr1y": -0.1,
-    "cagr3y": 2.5,
-    "cagr5y": -0.1,
+    "cagr1y": 0.2,
+    "cagr3y": 2.6,
+    "cagr5y": 0,
     "cagr10y": 0.6,
     "volatility": 4.4,
     "maxDrawdown": -17.2,
@@ -2265,7 +2265,7 @@
     "cagr10y": 9,
     "volatility": 19.7,
     "maxDrawdown": -38.6,
-    "sharpeRatio": 0.4
+    "sharpeRatio": 0.41
   },
   {
     "id": "xtrackers-world-tech",
@@ -2292,7 +2292,7 @@
     "cagr10y": 21.3,
     "volatility": 22.4,
     "maxDrawdown": -36,
-    "sharpeRatio": 0.82
+    "sharpeRatio": 0.83
   },
   {
     "id": "xtrackers-world-healthcare",
@@ -2319,7 +2319,7 @@
     "cagr10y": 10.1,
     "volatility": 15.1,
     "maxDrawdown": -26.2,
-    "sharpeRatio": 0.43
+    "sharpeRatio": 0.44
   },
   {
     "id": "xtrackers-world-industrials",
@@ -2346,7 +2346,7 @@
     "cagr10y": 11.1,
     "volatility": 17.6,
     "maxDrawdown": -38.9,
-    "sharpeRatio": 0.53
+    "sharpeRatio": 0.54
   },
   {
     "id": "spdr-world-healthcare",
@@ -2373,7 +2373,7 @@
     "cagr10y": 10.1,
     "volatility": 14.9,
     "maxDrawdown": -26.2,
-    "sharpeRatio": 0.44
+    "sharpeRatio": 0.45
   },
   {
     "id": "xtrackers-world-value",
@@ -2507,7 +2507,7 @@
     "cagr10y": 8.8,
     "volatility": 18.5,
     "maxDrawdown": -41.2,
-    "sharpeRatio": 0.38
+    "sharpeRatio": 0.4
   },
   {
     "id": "ishares-core-dax",
@@ -2638,7 +2638,7 @@
     "cagr10y": 12.2,
     "volatility": 15.6,
     "maxDrawdown": -34.2,
-    "sharpeRatio": 0.63
+    "sharpeRatio": 0.64
   },
   {
     "id": "ubs-msci-em",
@@ -2797,7 +2797,7 @@
     "cagr10y": 5.9,
     "volatility": 17.8,
     "maxDrawdown": -37.2,
-    "sharpeRatio": 0.24
+    "sharpeRatio": 0.26
   },
   {
     "id": "ishares-inflation-linked",
@@ -2986,7 +2986,7 @@
     "cagr10y": 7.7,
     "volatility": 20.4,
     "maxDrawdown": -39.8,
-    "sharpeRatio": 0.3
+    "sharpeRatio": 0.32
   },
   {
     "id": "amundi-core-sp500-dist",
